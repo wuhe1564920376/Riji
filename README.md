@@ -2,31 +2,27 @@
 
 日迹是一款 Windows 本地工作日志。一天可以写多条记录，用日期、标签、待办和全文搜索找回进展。无需账号，断网也能写作、查找和备份。
 
-**[下载 Windows x64 完整版 ZIP](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Windows-x64.zip)** · [所有版本和更新说明](https://github.com/wuhe1564920376/Riji/releases)
+## [⬇ 下载最新版日迹（Windows 完整版 ZIP）](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Windows-x64.zip)
 
-**0.13.1 更新**　打开日迹更快，深色主题启动时不再闪白。修复了导出 Markdown 后提示连接错误、需要重启的问题。使用 0.13.0 时，可在「设置与备份 → 软件更新」里检查并安装新版。
+适用于 Windows 10 / 11 x64。第一次使用只需下载这一个文件。
+
+右键点击下载的 ZIP，选择「全部解压」，再打开 `Riji` 文件夹，双击 **日迹.exe**。请保留整个文件夹。
 
 ![日迹浅色阅读界面，使用内置示例记录](images/reading.png)
 
-## 选择下载包
+## 第一次使用
 
-| 使用场景 | 下载 |
-| --- | --- |
-| 第一次使用，推荐 Windows 自带解压 | [完整 ZIP](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Windows-x64.zip) |
-| 第一次使用，想少下载一些，能解压 7z | [完整 7z](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Windows-x64.7z) |
-| 已有兼容的日迹正式版 | [小更新包](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Update-Windows-x64.zip) |
-| 检查下载文件是否完整 | [SHA-256 校验值](https://github.com/wuhe1564920376/Riji/releases/latest/download/SHA256SUMS.txt) |
+点「写一条」开始记录，也可以先点「浏览示例记录」。退出示例后，示例中的改动会消失。想从开始菜单打开日迹，可以双击「日迹设置.exe」添加入口。
 
-请从上表或 [Releases](https://github.com/wuhe1564920376/Riji/releases/latest) 下载。GitHub 自动生成的 Source code 压缩包只有本发布页的文件。
+<details>
+<summary>其他下载格式、文件校验和运行要求</summary>
 
-## 第一次打开
+- [7z 完整版](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Windows-x64.7z) 与 ZIP 内容相同，体积更小，需要支持 7z 的解压工具。
+- [SHA-256 校验值](https://github.com/wuhe1564920376/Riji/releases/latest/download/SHA256SUMS.txt) 用于核对下载文件是否完整。
+- 请将日迹解压到可写的文件夹。完整包已附带 Node.js，还需要 .NET Framework 4.8 和 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+- 日迹主程序和更新工具目前未做 Windows 代码签名。请核对发布地址和校验值。GitHub 自动生成的 Source code 压缩包仅含发布页资料。
 
-1. 在 Windows 10 或 11 x64 上，将完整包解压到一个可写的文件夹。
-2. 双击文件夹中的 **日迹.exe**。请保留整个文件夹。
-3. 点击「写一条」开始。想先试用，可以点击「浏览示例记录」。退出示例后，示例中的改动会消失。
-4. 如需开始菜单入口，双击「日迹设置.exe」即可添加。
-
-需要 .NET Framework 4.8 和 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。完整包已附带 Node.js。日迹主程序和更新工具目前未做 Windows 代码签名，下载时请核对发布地址和校验值。
+</details>
 
 ## 写作与回顾
 
@@ -37,24 +33,28 @@
 
 ![日迹深色写作界面，使用内置示例记录](images/writing.png)
 
-## 更新已有版本
+## 已经在用日迹？
 
-**已经在用 0.11.0 或 0.12.0？** 请先[下载小更新包](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Update-Windows-x64.zip)，按下面的手动升级步骤安装一次。首次安装请选择页面顶部的完整包。
+从 0.13.0 起，打开 **设置与备份 → 软件更新 → 检查更新**，发现新版后选择「立即更新并重启」即可。日迹会验证更新包签名、保存草稿并备份。无法确认草稿已保存时，升级会暂停。
 
-从 **0.13.0** 起，日迹默认在启动时检查更新，每 24 小时最多自动查询一次。可在「设置与备份 → 软件更新」里关闭，也可随时手动检查。
+默认每 24 小时最多自动检查一次，可在设置中关闭。发现新版后也可以明天再提醒或跳过该版本。
 
-- 有新版时，选择 **立即更新并重启**、明天提醒或查看详情。详情中可跳过这个版本。
-- 只有确认后才会下载。下载期间可以取消。日迹先验证签名和版本，再保存草稿、备份、安装并重新打开。未能确认草稿已保存时，安装会暂停。
-- 更新备份保存在原目录的 `data/program-backups`。建议把重要记录另存一份到其他磁盘。
-- 发布页中的 `.sig` 文件供客户端验证更新包，无需手动打开。更新包签名独立于 Windows 可执行文件的代码签名。
+[查看版本更新说明](https://github.com/wuhe1564920376/Riji/releases/latest)
 
-### 手动升级
+<details>
+<summary>旧版或在线更新失败时，如何手动升级？</summary>
+
+如果你使用 0.11.0、0.12.0，或暂时无法在线更新，可以手动升级。
 
 1. 保存草稿，关闭日迹和日迹设置。
-2. 把小更新包解压到**单独的临时文件夹**。运行 **更新日迹.exe**，选择原来的 **日迹.exe**。
-3. 确认版本和目录。更新完成后继续使用原入口。
+2. 下载[仅供已有版本升级的更新包](https://github.com/wuhe1564920376/Riji/releases/latest/download/Riji-Update-Windows-x64.zip)，解压到单独的临时文件夹。更新包无法单独运行日迹。
+3. 双击「更新日迹.exe」，选择原来的「日迹.exe」，确认版本和目录。升级后继续使用原入口。
 
-如果运行组件不匹配，请改用完整包。先关闭主窗口，在「日迹设置.exe」中停止后台服务。保留旧目录，把完整包解压到新位置，将旧版的整个 `data` 文件夹复制到新目录的「日迹.exe」旁。检查日志和附件后，再切换开始菜单入口。
+升级备份保存在原目录的 `data/program-backups`。发布页中的 `.sig` 文件供日迹自动验证更新，无需手动下载。
+
+如果运行组件不匹配，请使用页首的完整版。先关闭主窗口，在「日迹设置.exe」中停止后台服务。保留旧目录，将完整版解压到新位置，把旧目录的整个 `data` 文件夹复制到新目录的「日迹.exe」旁。核对记录和附件后，再切换开始菜单入口。
+
+</details>
 
 ## 数据与隐私
 
